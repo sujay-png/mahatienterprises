@@ -9,8 +9,8 @@ import { clientsData } from '../../data/clients/clientsData';
     </div>
 
     <div class="why-grid">
-      {clientsData.whyChooseUs.items.map((item, index) => (
-        <div class="why-card" style={`--animation-order: ${index};`}>
+      {clientsData.whyChooseUs.items.map((item) => (
+        <div class="why-card">
           <div class="icon-wrapper">
             <span class="material-symbols-outlined why-icon">{item.icon}</span>
           </div>
@@ -89,12 +89,15 @@ import { clientsData } from '../../data/clients/clientsData';
     opacity: 0;
     transform: translateY(30px);
     animation: fadeUpCard 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    /* Uses the inline style variable to stagger the animation */
-    animation-delay: calc(var(--animation-order) * 0.15s + 0.2s);
+    animation-delay: 0.2s;
     
     /* Smooth hover transitions */
     transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, background-color 0.3s ease;
   }
+
+  .why-card:nth-child(2) { animation-delay: 0.35s; }
+  .why-card:nth-child(3) { animation-delay: 0.5s; }
+  .why-card:nth-child(4) { animation-delay: 0.65s; }
 
   .why-card:hover {
     transform: translateY(-8px);

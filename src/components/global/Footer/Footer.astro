@@ -99,11 +99,11 @@ import logoImg from "../../../images/Logo.webp";
         <div class="contact-info">
           <div class="contact-item">
             <span class="material-symbols-outlined icon">location_on</span>
-            <p>
+            <address class="footer-address" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
               <a href="https://www.google.com/maps/place/Mahati+Enterprises/@13.3247672,74.7360214,849m/data=!3m2!1e3!4b1!4m16!1m9!4m8!1m0!1m6!1m2!1s0x3bbcbb40accadc29:0xf46266fb05e5a19f!2sMahati+Enterprises,+Ground+floor,+Sri+Vasudev%E2%80%99+Building,+Shop+No.+5,+1-27A4,+opposite+Swagtha+Gopura,+Kinnimulki,+Udupi,+Karnataka+576101!2m2!1d74.7408923!2d13.324762!3m5!1s0x3bbcbb40accadc29:0xf46266fb05e5a19f!8m2!3d13.324762!4d74.7408923!16s%2Fg%2F11xgw5q2yf?entry=ttu&g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="footer-link">
-                Udupi Office: Ground Floor, Sri Vasudev’ Building, Shop No. 5, 1-27A4, opposite Swagtha Gopura Kinnimulky, Udupi, Karnataka 576101
+                Udupi Office: <span itemprop="streetAddress">Ground Floor, Sri Vasudev’ Building, Shop No. 5, 1-27A4, opposite Swagtha Gopura Kinnimulky</span>, <span itemprop="addressLocality">Udupi</span>, <span itemprop="addressRegion">Karnataka</span> <span itemprop="postalCode">576101</span>
               </a>
-            </p>
+            </address>
           </div>
           <div class="contact-item">
             <span class="material-symbols-outlined icon">call</span>
@@ -307,6 +307,10 @@ import logoImg from "../../../images/Logo.webp";
     font-size: 1.2rem;
     flex-shrink: 0;
     margin-top: 2px;
+  }
+
+  .footer-address {
+    font-style: normal;
   }
 
   /* Bottom Bar styling matched to subtle line in 2nd image */

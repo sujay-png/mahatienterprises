@@ -1,0 +1,33 @@
+# Mahati Enterprises
+
+> Mahati Enterprises is a certified solar energy, UPS backup, and industrial battery solutions provider based in Udupi, Karnataka, serving residential, commercial, and industrial clients across coastal Karnataka.
+
+## Overview
+- **Website**: https://www.mahatienterprises.com
+- **Phone**: +91 7019351344 / +91 9483927870
+- **Email**: team@powertronics.co.in
+- **Address**: Ground Floor, Sri Vasudev' Building, Shop No. 5, 1-27A4, opposite Swagtha Gopura, Kinnimulky, Udupi, Karnataka 576101, India
+- **Service Areas**: Udupi, Mangalore, Manipal, Mulki, Moodabidri, and surrounding regions in Karnataka
+
+## Core Pages
+- [Home](https://www.mahatienterprises.com/): Overview of solar solutions, PM Surya Ghar Muft Bijli Yojana subsidy benefits, services, projects, and FAQs.
+- [About Us](https://www.mahatienterprises.com/about): Company background, certifications, and renewable energy expertise.
+- [All Products](https://www.mahatienterprises.com/products): Full catalog of solar systems, UPS solutions, and batteries.
+- [Solar Products](https://www.mahatienterprises.com/solar-products): On-grid, off-grid, and hybrid solar panels and inverter systems.
+- [UPS Solutions](https://www.mahatienterprises.com/ups-solutions): Online UPS, offline UPS, and power backup systems for businesses and homes.
+- [Batteries](https://www.mahatienterprises.com/batteries): Tubular inverter batteries, lithium-ion solar storage, and industrial VRLA/SLA batteries.
+- [Services](https://www.mahatienterprises.com/services): Site surveys, solar engineering, permitting, net metering, installation, and maintenance.
+- [Our Work](https://www.mahatienterprises.com/our-work): Case studies of residential and commercial solar installations.
+- [Clients](https://www.mahatienterprises.com/clients): Institutions and businesses powered by Mahati Enterprises.
+- [Blog](https://www.mahatienterprises.com/blog): Guides on solar subsidies, sizing, maintenance, UPS systems, and battery technology.
+- [Contact](https://www.mahatienterprises.com/contact): Free site assessment and consultation request.
+
+## Service Locations
+- [Solar Suppliers in Udupi](https://www.mahatienterprises.com/solar-suppliers-in-udupi)
+- [Solar Suppliers in Mangalore](https://www.mahatienterprises.com/solar-suppliers-in-mangalore)
+- [Solar Suppliers in Manipal](https://www.mahatienterprises.com/solar-suppliers-in-manipal)
+- [Solar Suppliers in Mulki](https://www.mahatienterprises.com/solar-suppliers-in-mulki)
+- [Solar Suppliers in Moodabidri](https://www.mahatienterprises.com/solar-suppliers-in-moodabidri)
+
+## Sitemap
+- [XML Sitemap](https://www.mahatienterprises.com/sitemap-index.xml)

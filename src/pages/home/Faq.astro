@@ -14,7 +14,7 @@ import { faqData } from '../../data/home/faq';
             <span class="material-symbols-outlined toggle-icon">expand_more</span>
           </button>
 
-          <div class="faq-content-wrapper" style={index === 0 ? "height: auto;" : "height: 0px;"}>
+          <div class="faq-content-wrapper">
             <div class="faq-content">
               {item.answerText && <p class="faq-text">{item.answerText}</p>}
               
@@ -165,6 +165,14 @@ import { faqData } from '../../data/home/faq';
   .faq-content-wrapper {
     overflow: hidden;
     transition: height 0.35s cubic-bezier(0.87, 0, 0.13, 1);
+  }
+
+  .faq-item[data-state="closed"] .faq-content-wrapper {
+    height: 0px;
+  }
+
+  .faq-item[data-state="open"] .faq-content-wrapper {
+    height: auto;
   }
 
   .faq-content {

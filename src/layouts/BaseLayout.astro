@@ -104,6 +104,15 @@ const seo = getSeoData(pathname, {
         schedulePageLoad();
       }
     </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async is:inline src="https://www.googletagmanager.com/gtag/js?id=G-PKFD6Y404V"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-PKFD6Y404V');
+    </script>
   </head>
   <body>
     <!-- Global Header -->

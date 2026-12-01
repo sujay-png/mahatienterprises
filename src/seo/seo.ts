@@ -765,6 +765,8 @@ export function generateOrganizationSchema(): Record<string, any> {
       }
     ],
     priceRange: '₹₹₹',
+    hasMap: 'https://share.google/Ee0PWhwdkQQszUOx3',
+    sameAs: ['https://share.google/Ee0PWhwdkQQszUOx3'],
     areaServed: [
       { '@type': 'AdministrativeArea', name: 'Karnataka' },
       { '@type': 'City', name: 'Udupi' },
