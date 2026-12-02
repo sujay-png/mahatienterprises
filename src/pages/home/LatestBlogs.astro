@@ -14,6 +14,10 @@ const query = `
           node {
             sourceUrl
             altText
+            mediaDetails {
+              width
+              height
+            }
           }
         }
       }
@@ -50,13 +54,15 @@ const posts = data.posts.nodes;
         posts.map((post: any) => (
           <article class="blog-card">
             <!-- IMAGE -->
-            <a href={`/blog/${post.slug}`} class="blog-image-link">
+            <a href={`/blog/${post.slug}`} class="blog-image-link" aria-label={post.title}>
               {
                 post.featuredImage?.node?.sourceUrl ? (
                   <img
                     src={post.featuredImage.node.sourceUrl}
                     alt={post.featuredImage.node.altText || post.title}
                     class="blog-image"
+                    width={post.featuredImage.node.mediaDetails?.width || 1200}
+                    height={post.featuredImage.node.mediaDetails?.height || 630}
                     loading="lazy"
                   />
                 ) : (
@@ -66,13 +72,13 @@ const posts = data.posts.nodes;
                 )
               }
               <div class="image-overlay"></div>
-              <span class="image-arrow">↗</span>
+              <span class="image-arrow" aria-hidden="true">↗</span>
             </a>
 
             <!-- CONTENT -->
             <div class="blog-content">
               <div class="blog-meta">
-                <span>
+                <time datetime={post.date}>
                   {
                     new Date(post.date).toLocaleDateString("en-IN", {
                       day: "2-digit",
@@ -80,7 +86,7 @@ const posts = data.posts.nodes;
                       year: "numeric",
                     })
                   }
-                </span>
+                </time>
                 <span class="meta-dot"></span>
                 <span>Insights</span>
               </div>
@@ -94,8 +100,8 @@ const posts = data.posts.nodes;
               <div class="excerpt" set:html={post.excerpt}></div>
 
               <a href={`/blog/${post.slug}`} class="read-more">
-                <span>Read Article</span>
-                <span class="read-arrow">→</span>
+                <span>Read Article</span><span class="sr-only">: {post.title}</span>
+                <span class="read-arrow" aria-hidden="true">→</span>
               </a>
             </div>
           </article>
@@ -231,6 +237,18 @@ const posts = data.posts.nodes;
     height: 100%;
     object-fit: cover;
     transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
   }
 
   .blog-card:hover .blog-image {

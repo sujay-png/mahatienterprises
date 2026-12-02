@@ -15,6 +15,12 @@ import WhyChooseClients from '../components/clients/WhyChooseClients.astro';
 import Faq from '../pages/home/Faq.astro';
 import Cta from '../pages/home/Cta.astro';
 import LatestBlogs from '../pages/home/LatestBlogs.astro';
+import { faqData } from '../data/home/faq';
+
+const homeFaqSchema = faqData.items.map((item) => ({
+  question: item.question,
+  answer: item.answerText || (item.answerList ? item.answerList.join(' ') : ''),
+}));
 
 const solarMobile = await getImage({
   src: solarImage,
@@ -28,7 +34,7 @@ const solarDesktop = await getImage({
 });
 ---
 
-<BaseLayout title="Reliable Solar Suppliers In Udupi | Mahati Enterprises" description="Mahati Enterprises is a reliable solar supplier in Udupi offering solar panels, solar systems, batteries & UPS solutions for homes and businesses.">
+<BaseLayout title="Reliable Solar Suppliers In Udupi | Mahati Enterprises" description="Mahati Enterprises is a reliable solar supplier in Udupi offering solar panels, solar systems, batteries & UPS solutions for homes and businesses." faq={homeFaqSchema}>
   <link
     slot="head"
     rel="preload"

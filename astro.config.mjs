@@ -141,5 +141,8 @@ export default defineConfig({
 
     '/blog/indias-most-popular-places-that-have-embraced-green-energy': '/blog/green-energy-places-in-india',
     '/indias-most-popular-places-that-have-embraced-green-energy': '/blog/green-energy-places-in-india',
+
+    '/vedavyasa-tantry-marpalli-udupi': '/our-work/on-grid-solar-system-udupi',
+    '/chandrakanth-kramballi-udupi': '/our-work/solar-system-for-home-manipal',
   },
 });

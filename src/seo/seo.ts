@@ -154,191 +154,231 @@ export const SITE_CONFIG = {
  */
 export const PAGE_SEO_CONFIGS: Record<string, SeoConfig> = {
   '/': {
-    primaryKeyword: 'Batteries',
-    focusKeyphrase: 'Batteries',
+    primaryKeyword: 'solar supplier',
+    focusKeyphrase: 'solar supplier',
     title: 'Top Solar Suppliers in Udupi | Mahati Enterprises',
     canonical: 'https://www.mahatienterprises.com/',
     description:
       'Looking for reliable solar suppliers in Udupi? Mahati Enterprises offers top solar products, UPS systems, and batteries for homes and businesses.',
     keywords: [
-      'Batteries',
-      'solar rooftop installation Karnataka',
-      'solar panel company Udupi',
+      'solar supplier',
       'solar suppliers in udupi',
-      'solar suppliers Mangalore',
-      'UPS battery dealers Karnataka',
-      'PM Surya Ghar Muft Bijli Yojana',
-      'commercial solar installer'
+      'solar supplier udupi',
+      'solar dealers udupi',
+      'power backup solution',
+      'solar solutions',
+      'ups battery dealers',
+      'solar energy solutions',
+      'solar power for home',
+      'rooftop solar'
     ],
     type: 'website'
   },
   '/about': {
-    primaryKeyword: 'Solar products',
-    focusKeyphrase: 'Solar products',
+    primaryKeyword: 'best solar suppliers',
+    focusKeyphrase: 'best solar suppliers',
     title: 'About Us | Certified Solar Energy & Power Experts',
     description:
       'Learn about Mahati Enterprises, an authorized and certified renewable power solutions provider specializing in rooftop solar installations and UPS backup across Karnataka.',
     keywords: [
-      'Solar products',
-      'about Mahati Enterprises',
-      'solar contractor Karnataka',
-      'certified solar installers',
-      'renewable energy company Udupi',
-      'solar channel partner Karnataka'
+      'best solar suppliers',
+      'solar suppliers in udupi',
+      'solar dealers in mangalore',
+      'best solar panel company',
+      'solar panel companies',
+      'renewable energy solutions',
+      'solar installation',
+      'best solar suppliers udupi',
+      'reliable solar suppliers in udupi',
+      'power backup solutions'
     ],
     type: 'website'
   },
   '/services': {
-    primaryKeyword: 'Solar Technology',
-    focusKeyphrase: 'Solar Technology',
+    primaryKeyword: 'solar panel installation',
+    focusKeyphrase: 'solar panel installation',
     title: 'Solar & Power Services | Consultation, Installation & Maintenance',
     description:
       'End-to-end solar power and backup services including site survey, solar design, subsidy assistance, BESCOM/MESCOM grid liaison, installation, and preventative maintenance.',
     keywords: [
-      'Solar Technology',
+      'solar panel installation',
+      'solar panel installers',
+      'solar installation udupi',
       'solar installation service',
-      'solar subsidy assistance Karnataka',
-      'net metering approval Karnataka',
-      'solar panel maintenance service',
-      'UPS battery maintenance'
+      'solar subsidy assistance',
+      'solar maintenance',
+      'solar panel guide',
+      'solar panel cleaning',
+      'solar system installation',
+      'Solar panel maintenance mangalore',
+      'UPS maintenance',
+      'solar repair udupi',
+      'solar panel repair mangalore'
     ],
     type: 'website'
   },
   '/products': {
-    primaryKeyword: 'Solar solutions',
-    focusKeyphrase: 'Solar solutions',
+    primaryKeyword: 'solar energy',
+    focusKeyphrase: 'solar energy',
     title: 'Products: Solar Solutions, UPS Systems & Batteries | Mahati Enterprises',
     description:
       'Explore high-quality products from Mahati Enterprises, including solar panels, UPS systems, batteries and services.',
     keywords: [
-      'Solar solutions',
+      'solar energy',
+      'solar panel suppliers',
+      'rooftop solar',
+      'solar products udupi',
+      'top solar suppliers udupi',
       'solar panels',
-      'solar inverters',
-      'industrial batteries',
-      'online UPS',
-      'tubular batteries',
-      'lithium-ion solar batteries',
-      'solar products'
+      'solar ups',
+      'solar installers udupi',
+      'solar installation mangalore',
+      'power backup solutions'
     ],
     type: 'website'
   },
   '/solar-products': {
-    primaryKeyword: 'Solar Solutions',
-    focusKeyphrase: 'Solar Solutions',
+    primaryKeyword: 'solar products',
+    focusKeyphrase: 'solar products',
     title: 'Solar Solutions | Off-Grid, On-Grid & Hybrid Solar Products & More',
     exactTitle: true,
     description:
       'High-efficiency monocrystalline solar panels, rooftop systems, and smart inverters tailored for residential, commercial, and agricultural power needs.',
     keywords: [
+      'solar products',
       'Solar Solutions',
-      'monocrystalline solar panels',
-      'on-grid solar system Karnataka',
-      'off-grid solar power',
-      'hybrid solar inverter',
-      'residential solar panels',
-      'industrial rooftop solar'
+      'solar panel system',
+      'on grid solar system',
+      'solar technology',
+      'hybrid solar system',
+      'off grid solar',
+      'solar water heater',
+      'solar water pump',
+      'solar street lights',
+      'solar heat pump',
+      'power backup solutions'
     ],
     type: 'website'
   },
   '/products/solar': {
-    primaryKeyword: 'Solar Solutions',
-    focusKeyphrase: 'Solar Solutions',
+    primaryKeyword: 'solar products',
+    focusKeyphrase: 'solar products',
     title: 'Solar Solutions | Off-Grid, On-Grid & Hybrid Solar Products & More',
     exactTitle: true,
     description:
       'High-efficiency monocrystalline solar panels, rooftop systems, and smart inverters tailored for residential, commercial, and agricultural power needs.',
     keywords: [
+      'solar products',
       'Solar Solutions',
-      'monocrystalline solar panels',
-      'on-grid solar system Karnataka',
-      'off-grid solar power',
-      'hybrid solar inverter',
-      'residential solar panels',
-      'industrial rooftop solar'
+      'solar panel system',
+      'on grid solar system',
+      'solar technology',
+      'hybrid solar system',
+      'off grid solar',
+      'solar water heater',
+      'solar water pump',
+      'solar street lights',
+      'solar heat pump',
+      'power backup solutions'
     ],
     type: 'website'
   },
   '/batteries': {
-    primaryKeyword: 'Battery',
-    focusKeyphrase: 'Battery',
+    primaryKeyword: 'Batteries wholesaler',
+    focusKeyphrase: 'Batteries wholesaler',
     title: 'Batteries | Inverter Batteries, Tubular & Industrial Power Backup',
     description:
       'Long-life tubular inverter batteries, lithium-ion energy storage, and industrial VRLA/SLA batteries designed for heavy backup and harsh environments.',
     keywords: [
-      'Battery',
-      'inverter batteries Karnataka',
-      'tubular battery Udupi',
-      'lithium ion solar battery',
-      'industrial battery replacement',
-      'VRLA battery suppliers',
-      'SLA battery'
+      'Batteries wholesaler',
+      'Solar battery',
+      'solar batteries udupi',
+      'battery wholesaler udupi',
+      'Inverter battery',
+      'ups battery',
+      'lithium ion battery for inverter',
+      'lead acid battery',
+      'VRLA batteries',
+      'SLA batteries'
     ],
     type: 'website'
   },
   '/products/batteries': {
-    primaryKeyword: 'Battery',
-    focusKeyphrase: 'Battery',
+    primaryKeyword: 'Batteries wholesaler',
+    focusKeyphrase: 'Batteries wholesaler',
     title: 'Batteries | Inverter Batteries, Tubular & Industrial Power Backup',
     description:
       'Long-life tubular inverter batteries, lithium-ion energy storage, and industrial VRLA/SLA batteries designed for heavy backup and harsh environments.',
     keywords: [
-      'Battery',
-      'inverter batteries Karnataka',
-      'tubular battery Udupi',
-      'lithium ion solar battery',
-      'industrial battery replacement',
-      'VRLA battery suppliers',
-      'SLA battery'
+      'Batteries wholesaler',
+      'Solar battery',
+      'solar batteries udupi',
+      'battery wholesaler udupi',
+      'Inverter battery',
+      'ups battery',
+      'lithium ion battery for inverter',
+      'lead acid battery',
+      'VRLA batteries',
+      'SLA batteries'
     ],
     type: 'website'
   },
   '/ups-solutions': {
-    primaryKeyword: 'UPS Systems',
-    focusKeyphrase: 'UPS Systems',
+    primaryKeyword: 'UPS solutions',
+    focusKeyphrase: 'UPS solutions',
     title: 'UPS Systems | Online UPS & Offline Power Backup for Business & Home',
     description:
       'Industrial-grade online UPS systems, pure sine wave home inverters, and heavy-duty three-phase UPS for hospitals, IT offices, and manufacturing units.',
     keywords: [
-      'UPS Systems',
-      'online UPS Karnataka',
-      'industrial UPS supplier',
-      '3 phase UPS systems',
-      'home inverter UPS',
-      'pure sine wave inverter',
-      'offline UPS'
+      'UPS solutions',
+      'UPS for home',
+      'UPS supplier udupi',
+      'UPS dealers mangalore',
+      'Online UPS',
+      'offline UPS',
+      'UPS power backup',
+      'best UPS for home',
+      'industrial UPS system',
+      'power backup solutions'
     ],
     type: 'website'
   },
   '/products/ups': {
-    primaryKeyword: 'UPS Systems',
-    focusKeyphrase: 'UPS Systems',
+    primaryKeyword: 'UPS solutions',
+    focusKeyphrase: 'UPS solutions',
     title: 'UPS Systems | Online UPS & Offline Power Backup for Business & Home',
     description:
       'Industrial-grade online UPS systems, pure sine wave home inverters, and heavy-duty three-phase UPS for hospitals, IT offices, and manufacturing units.',
     keywords: [
-      'UPS Systems',
-      'online UPS Karnataka',
-      'industrial UPS supplier',
-      '3 phase UPS systems',
-      'home inverter UPS',
-      'pure sine wave inverter',
-      'offline UPS'
+      'UPS solutions',
+      'UPS for home',
+      'UPS supplier udupi',
+      'UPS dealers mangalore',
+      'Online UPS',
+      'offline UPS',
+      'UPS power backup',
+      'best UPS for home',
+      'industrial UPS system',
+      'power backup solutions'
     ],
     type: 'website'
   },
   '/our-work': {
-    primaryKeyword: 'Solar projects',
-    focusKeyphrase: 'Solar projects',
+    primaryKeyword: 'solar installation',
+    focusKeyphrase: 'solar installation',
     title: 'Our Work | Solar & UPS Projects Portfolio Across Karnataka',
     description:
       'Browse completed solar power installations and commercial UPS deployments across educational institutions, industries, commercial complexes, and residences.',
     keywords: [
-      'Solar projects',
-      'solar project portfolio',
-      'rooftop solar installations Karnataka',
-      'solar case studies',
-      'commercial solar installations',
-      'Mahati Enterprises projects'
+      'solar installation',
+      'rooftop solar installation',
+      'solar projects',
+      'rooftop solar projects',
+      'solar system for home',
+      'commercial rooftop solar',
+      'residential solar panel installation',
+      'solar rooftop projects',
+      'solar panel project'
     ],
     type: 'website'
   },
@@ -485,33 +525,39 @@ export const PAGE_SEO_CONFIGS: Record<string, SeoConfig> = {
     type: 'article'
   },
   '/clients': {
-    primaryKeyword: 'Clients',
-    focusKeyphrase: 'Clients',
+    primaryKeyword: 'commercial solar panels',
+    focusKeyphrase: 'commercial solar panels',
     title: 'Our Clients | Trusted by Businesses, Institutions & Homeowners',
     description:
       'See why leading corporations, government bodies, universities, and thousands of homeowners across Karnataka trust Mahati Enterprises for solar and backup power.',
     keywords: [
-      'Clients',
-      'Mahati Enterprises clients',
-      'solar clients Karnataka',
-      'commercial solar partners',
-      'industrial power clients'
+      'commercial solar panels',
+      'solar partners',
+      'solar clients',
+      'solar power clients',
+      'solar for business',
+      'solar energy for business',
+      'solar power system for business',
+      'commercial solar solutions'
     ],
     type: 'website'
   },
   '/blog': {
-    primaryKeyword: 'Solar energy',
-    focusKeyphrase: 'Solar energy',
+    primaryKeyword: 'solar energy',
+    focusKeyphrase: 'solar energy',
     title: 'Solar Energy: Insights, Guides & Latest Industry Trends',
     description:
       'Solar energy blog with expert tips, guides, and updates. Learn about solar systems, batteries, and sustainable power solutions.',
     keywords: [
-      'Solar energy',
-      'solar blog India',
-      'solar energy insights',
-      'solar subsidy guides 2026',
-      'UPS battery maintenance tips',
-      'solar panel reviews'
+      'solar energy',
+      'solar guide',
+      'solar blogs',
+      'solar panel guide',
+      'Solar subsidy',
+      'PM Surya Ghar Yojana',
+      'how solar panels work',
+      'types of solar panels',
+      'advantages of solar panels'
     ],
     type: 'website'
   },
@@ -723,6 +769,7 @@ export function generateOrganizationSchema(): Record<string, any> {
     '@type': ['LocalBusiness', 'SolarEnergyContractor', 'Organization'],
     '@id': `${SITE_CONFIG.siteUrl}/#organization`,
     name: SITE_CONFIG.siteName,
+    description: SITE_CONFIG.defaultDescription,
     url: SITE_CONFIG.siteUrl,
     logo: {
       '@type': 'ImageObject',
@@ -735,6 +782,15 @@ export function generateOrganizationSchema(): Record<string, any> {
     image: `${SITE_CONFIG.siteUrl}/#logo`,
     telephone: SITE_CONFIG.contact.phonePrimary,
     email: SITE_CONFIG.contact.email,
+    openingHours: SITE_CONFIG.contact.openingHours,
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: SITE_CONFIG.contact.phonePrimary,
+      contactType: 'customer service',
+      email: SITE_CONFIG.contact.email,
+      areaServed: 'IN',
+      availableLanguage: ['English', 'Kannada', 'Hindi']
+    },
     address: {
       '@type': 'PostalAddress',
       streetAddress: SITE_CONFIG.contact.address.street,
@@ -793,6 +849,11 @@ export function generateWebSiteSchema(): Record<string, any> {
     publisher: {
       '@id': `${SITE_CONFIG.siteUrl}/#organization`
     },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: `${SITE_CONFIG.siteUrl}/blog?q={search_term_string}`,
+      'query-input': 'required name=search_term_string'
+    },
     inLanguage: 'en-IN'
   };
 }
@@ -803,8 +864,12 @@ export function generateWebSiteSchema(): Record<string, any> {
 export function generateWebPageSchema(
   url: string,
   title: string,
-  description: string
+  description: string,
+  publishedTime?: string,
+  modifiedTime?: string
 ): Record<string, any> {
+  const defaultPublished = '2026-01-01T00:00:00.000Z';
+  const defaultModified = '2026-12-01T00:00:00.000Z';
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -812,11 +877,23 @@ export function generateWebPageSchema(
     url,
     name: title,
     description,
+    datePublished: publishedTime || defaultPublished,
+    dateModified: modifiedTime || defaultModified,
+    publisher: {
+      '@id': `${SITE_CONFIG.siteUrl}/#organization`
+    },
+    mainEntity: {
+      '@id': `${SITE_CONFIG.siteUrl}/#organization`
+    },
     isPartOf: {
       '@id': `${SITE_CONFIG.siteUrl}/#website`
     },
     about: {
       '@id': `${SITE_CONFIG.siteUrl}/#organization`
+    },
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', '.surya-description', '.mission-desc', '.faq-text']
     },
     inLanguage: 'en-IN'
   };
@@ -998,6 +1075,15 @@ export function getLocationSeo(
     url: canonical,
     telephone: SITE_CONFIG.contact.phonePrimary,
     email: SITE_CONFIG.contact.email,
+    openingHours: SITE_CONFIG.contact.openingHours,
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: SITE_CONFIG.contact.phonePrimary,
+      contactType: 'customer service',
+      email: SITE_CONFIG.contact.email,
+      areaServed: 'IN',
+      availableLanguage: ['English', 'Kannada', 'Hindi']
+    },
     address: {
       '@type': 'PostalAddress',
       streetAddress: SITE_CONFIG.contact.address.street,
@@ -1094,8 +1180,8 @@ export function getBlogPaginationSeo(
       : 'Solar energy blog with expert tips, guides, and updates. Learn about solar systems, batteries, and sustainable power solutions.';
 
   return {
-    primaryKeyword: 'Solar energy',
-    focusKeyphrase: 'Solar energy',
+    primaryKeyword: 'solar energy',
+    focusKeyphrase: 'solar energy',
     title: pageTitle,
     description: pageDescription,
     canonical
@@ -1153,7 +1239,7 @@ export function getSeoData(
   const schemaGraph: any[] = [
     generateOrganizationSchema(),
     generateWebSiteSchema(),
-    generateWebPageSchema(finalCanonical, finalTitle, finalDescription),
+    generateWebPageSchema(finalCanonical, finalTitle, finalDescription, merged.publishedTime, merged.modifiedTime),
     breadcrumbSchema
   ];
 

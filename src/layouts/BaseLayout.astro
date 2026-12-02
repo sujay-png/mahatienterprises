@@ -43,8 +43,11 @@ const seo = getSeoData(pathname, {
     <meta name="keywords" content={seo.keywords} />
     <meta name="author" content={seo.author} />
     <meta name="publisher" content={seo.publisher} />
+    <meta name="date" content={seo.openGraph.publishedTime || '2026-01-01'} />
+    <meta name="last-modified" content={seo.openGraph.modifiedTime || '2026-12-01'} />
     <meta name="robots" content={seo.robots} />
     <link rel="canonical" href={seo.canonical} />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap-index.xml" />
     <slot name="head" />
 
     <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
