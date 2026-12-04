@@ -7,18 +7,27 @@ import { subsidyData } from '../../data/home/subsidy';
     <!-- Main Content Container -->
     <div class="subsidy-content">
       
-      <!-- Left Side: Title & Paragraph (Vertically Centered) -->
+      <!-- Left Side: Title, Paragraph & CTA -->
       <div class="info-container">
         <h2 class="subsidy-title">
-          {subsidyData?.title || "PM Surya Ghar Muft Bijli Yojana"}
+          {subsidyData?.title || "Solar Panel Supply & Installation"}
         </h2>
 
-        <p class="subsidy-desc">
-          {subsidyData?.description || "Unlock up to ₹78,000 in government subsidies for your residential rooftop solar installation. Let us handle the paperwork and technical compliance."}
-        </p>
+        {(subsidyData?.description || "Unlock up to ₹78,000 in government subsidies for your residential rooftop solar installation. Let us handle the paperwork and technical compliance.")
+          .split('\n\n')
+          .map((paragraph) => (
+            <p class="subsidy-desc">{paragraph}</p>
+          ))}
+
+        <!-- Action CTA Button -->
+        <div class="action-container">
+          <a href={subsidyData?.btnHref || "/contact"} class="subsidy-btn">
+            {subsidyData?.btnText || "Apply for Subsidy"}
+          </a>
+        </div>
       </div>
 
-      <!-- Right Side: 4 Points Stacked Vertically + CTA Button -->
+      <!-- Right Side: 4 Points Stacked Vertically -->
       <div class="right-column">
         <div class="stats-row">
           {subsidyData?.stats?.map((stat) => (
@@ -27,13 +36,6 @@ import { subsidyData } from '../../data/home/subsidy';
               <span class="stat-label">{stat.label}</span>
             </div>
           ))}
-        </div>
-
-        <!-- Action CTA Button -->
-        <div class="action-container">
-          <a href={subsidyData?.btnHref || "/contact"} class="subsidy-btn">
-            {subsidyData?.btnText || "Apply for Subsidy"}
-          </a>
         </div>
       </div>
 
@@ -101,9 +103,13 @@ import { subsidyData } from '../../data/home/subsidy';
     font-family: var(--font-body, 'Hanken Grotesk', sans-serif);
     font-size: 16px;
     line-height: 26px;
-    color: var(--color-text-muted, #475569);
-    margin-bottom: 0;
-    white-space: pre-line;
+    color: #000000;
+    max-width: 460px;
+    margin-bottom: 14px;
+  }
+
+  .subsidy-desc:last-of-type {
+    margin-bottom: 24px;
   }
 
   .right-column {
@@ -113,7 +119,7 @@ import { subsidyData } from '../../data/home/subsidy';
     width: 100%;
   }
 
-  /* Glassmorphism Stat Cards */
+  /* Stat Cards */
   .stats-row {
     display: flex;
     flex-direction: column;
