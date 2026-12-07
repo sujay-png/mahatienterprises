@@ -71,25 +71,25 @@ export const clientsData = {
         icon: "verified",
         subtitle: "Registered Vendor",
         title: "Government Registered",
-        description: "We're a registered vendor for public-sector and institutional procurement, so onboarding and compliance are straightforward from day one."
+        description: "We are a registered vendor for residential, public-sector, and institutional procurement, so onboarding and subsidy compliance are straightforward from day one."
       },
       {
         icon: "trending_up",
         subtitle: "Track Record",
         title: "Proven Across Sectors",
-        description: "From railway infrastructure to university campuses to hospitals, our systems already run in sectors that can least afford downtime."
+        description: "From railway infrastructure and university campuses to hospitals and homes, our solar energy solutions and UPS systems already run in sectors that can least afford downtime."
       },
       {
         icon: "map",
         subtitle: "Full Coverage",
         title: "Two Offices",
-        description: "With teams based in Udupi and Hubli, we support installations and service calls across Karnataka without the delays of a single-city vendor."
+        description: "With offices in Kinnimulki, Udupi and Hubli, we provide rapid local installation, genuine spare parts, and preventive maintenance across Karnataka."
       },
       {
         icon: "handshake",
         subtitle: "Trust",
         title: "Long Relationships",
-        description: "Many organizations have worked with us across multiple projects and renewals — our aim is repeat trust, not one-time sales."
+        description: "Recognized among the most reliable solar dealers Udupi and UPS battery dealers, we back every installation with transparent guidance and responsive after-sales support."
       }
     ]
   },
