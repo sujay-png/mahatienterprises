@@ -30,5 +30,5 @@ export const heroData: HeroData = {
     href: "/projects",
     icon: "arrow_forward"
   },
-  bgImageSrc: "/src/images/solar-bg.png"
+  bgImageSrc: "/src/images/solar-bg.webp"
 };

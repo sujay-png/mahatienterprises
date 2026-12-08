@@ -10,6 +10,9 @@ import { servicesData } from '../../data/home/services';
       <div class="services-header">
         <h2 class="services-title">{servicesData?.title || "Our Services"}</h2>
         <div class="accent-bar"></div>
+        {servicesData?.subtitle && (
+          <p class="services-subtitle">{servicesData.subtitle}</p>
+        )}
       </div>
       <div class="carousel-nav">
         <button class="nav-btn prev-btn" aria-label="Previous services">
@@ -85,6 +88,15 @@ import { servicesData } from '../../data/home/services';
     width: 60px;
     background-color: #e65c00;
     border-radius: 999px;
+  }
+
+  .services-subtitle {
+    font-family: var(--font-body, 'Hanken Grotesk', sans-serif);
+    font-size: 16px;
+    line-height: 24px;
+    color: #cbd5e1;
+    margin-top: 16px;
+    max-width: 720px;
   }
 
   /* Navigation Buttons */

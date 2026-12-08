@@ -3,22 +3,47 @@ import { Image } from 'astro:assets';
 
 const images = import.meta.glob<{ default: ImageMetadata }>('../../images/*.webp', { eager: true });
 
-// Filter out irrelevant images (like backgrounds, main logo, or hero images)
+const clientLogoFiles = new Set([
+  'agriculture-science-university-dharwad.webp',
+  'airtech-industries-dharwad.webp',
+  'aj-institute-engineering-logo.webp',
+  'ambalpady-medical-logo.webp',
+  'apolo-international-hotel-sirsi.webp',
+  'asian-paints.webp',
+  'bhargavi-logo.webp',
+  'chinmaya-trust-chinmaya-college.webp',
+  'd-cake-house-logo.webp',
+  'differentech-solutions.webp',
+  'gee-dee-advertising-private-limited.webp',
+  'hampi-university.webp',
+  'indian-railways.webp',
+  'kalbavi-logo.webp',
+  'karnataka-shikshana-seva.webp',
+  'karnataka-university-dharwad.webp',
+  'kptcl.webp',
+  'mishra-peda-dharwad.webp',
+  'nandagokula-logo.webp',
+  'swarna-logo.webp',
+  'the-tail-wholesaler-logo.webp',
+  'vrl-logo.webp',
+]);
+
+const formatClientAlt = (filePath: string) => {
+  const name = (filePath.split('/').pop() || '')
+    .replace(/\.webp$/i, '')
+    .replace(/-logo$/i, '')
+    .replace(/-/g, ' ')
+    .replace(/\b\w/g, (c) => c.toUpperCase());
+  return `${name} - Solar & UPS Client of Mahati Enterprises`;
+};
+
+// Only include actual client logos (avoid pulling in newly-converted product/project .webp images)
 const clientLogos = Object.entries(images)
-  .filter(([path]) => {
-    return (
-      !path.includes('Logo.webp') &&
-      !path.includes('Client-Hero.webp') &&
-      !path.includes('solar-bg.png') &&
-      !path.includes('Our-work') &&
-      !path.includes('Product-Banner') &&
-      !path.includes('raghavendra-') &&
-      !path.includes('msme.webp') &&
-      !path.includes('nsic.webp') &&
-      !path.includes('sathyamev-jayathe.webp')
-    );
-  })
-  .map(([_, module]) => module.default);
+  .filter(([path]) => clientLogoFiles.has(path.split('/').pop() || ''))
+  .map(([path, module]) => ({
+    src: module.default,
+    alt: formatClientAlt(path),
+  }));
 ---
 
 <section class="logos-section">
@@ -28,7 +53,7 @@ const clientLogos = Object.entries(images)
       <div class="marquee-group">
         {clientLogos.map((logo) => (
           <div class="logo-item">
-            <Image src={logo} alt="Client Logo" class="logo-img" width={180} widths={[120, 150, 180, 240, 300]} sizes="(max-width: 640px) 150px, 180px" />
+            <Image src={logo.src} alt={logo.alt} class="logo-img" width={180} widths={[120, 150, 180, 240, 300]} sizes="(max-width: 640px) 150px, 180px" />
           </div>
         ))}
       </div>
@@ -36,7 +61,7 @@ const clientLogos = Object.entries(images)
       <div class="marquee-group" aria-hidden="true">
         {clientLogos.map((logo) => (
           <div class="logo-item">
-            <Image src={logo} alt="Client Logo" class="logo-img" width={180} widths={[120, 150, 180, 240, 300]} sizes="(max-width: 640px) 150px, 180px" />
+            <Image src={logo.src} alt={logo.alt} class="logo-img" width={180} widths={[120, 150, 180, 240, 300]} sizes="(max-width: 640px) 150px, 180px" />
           </div>
         ))}
       </div>

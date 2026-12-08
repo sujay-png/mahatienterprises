@@ -7,83 +7,73 @@ export interface ServiceItem {
 
 export interface ServicesData {
   title: string;
+  subtitle?: string;
   items: ServiceItem[];
 }
 
 export const servicesData: ServicesData = {
   title: "Our Services",
+  subtitle: "As a full-service solar supplier, we manage every stage of your solar solutions project from feasibility to commissioning:",
   items: [
     {
       id: "viability-studies",
       icon: "analytics",
       title: "Viability Studies",
-      description: "Comprehensive analysis of site potential, energy needs, and financial feasibility."
+      description: "Detailed rooftop shading analysis, load assessment, and ROI evaluation for solar power for home and business setups."
     },
     {
       id: "site-specific-design",
       icon: "architecture",
       title: "Site-specific Design",
-      description: "Custom solar designs tailored to your property's unique dimensions and requirements."
+      description: "Custom rooftop solar and ground-mounted designs tailored to your property's unique dimensions and structural requirements."
     },
     {
       id: "engineering",
       icon: "engineering",
       title: "Engineering",
-      description: "Detailed electrical and structural engineering to ensure system safety and performance."
+      description: "Precision electrical and mechanical engineering built for coastal weather durability and maximum daily unit generation."
     },
     {
       id: "permitting",
       icon: "description",
       title: "Permitting",
-      description: "Handling all local regulatory approvals, grid connectivity permits, and documentation."
+      description: "Complete handling of MESCOM technical feasibility, net-metering documentation, and PM Surya Ghar subsidy approvals."
     },
     {
       id: "equipment-procurement",
       icon: "inventory_2",
       title: "Equipment Procurement",
-      description: "Sourcing tier-1 solar panels, inverters, and premium components for your project."
+      description: "Sourcing Tier-1 solar panels, smart inverters, and certified battery storage components for your project."
     },
     {
-      id: "sitework",
-      icon: "landscape",
-      title: "SiteWork",
-      description: "Preparing the installation site, including civil work and infrastructure preparation."
-    },
-    {
-      id: "construction",
+      id: "sitework-and-construction",
       icon: "construction",
-      title: "Construction",
-      description: "Professional construction services ensuring long-term structural integrity."
+      title: "SiteWork & Construction",
+      description: "Safe mounting structure fabrication and civil preparation for residential, commercial, and industrial roofs."
     },
     {
       id: "installation",
       icon: "build",
       title: "Installation",
-      description: "Expert installation of solar panels and electrical systems by certified technicians."
+      description: "Expert installation of solar panels, inverters, and power backup solution wiring by certified local technicians."
     },
     {
       id: "commissioning",
       icon: "check_circle",
       title: "Commissioning",
-      description: "System testing, grid synchronization, and final safety inspections before go-live."
+      description: "System testing, grid synchronization, bidirectional meter setup, and final safety inspections before go-live."
     },
     {
       id: "rooftop-systems",
       icon: "roofing",
-      title: "Rooftop systems",
-      description: "Efficient solar installations designed for residential and commercial rooftops."
+      title: "Rooftop Systems",
+      description: "Efficient rooftop solar installations designed for residential homes, apartments, and commercial buildings."
     },
     {
       id: "ground-mounted-systems",
       icon: "solar_power",
       title: "Ground Mounted Systems",
-      description: "Scalable ground-mounted solar arrays for large properties and industrial sites."
-    },
-    {
-      id: "operation-and-maintenance",
-      icon: "settings",
-      title: "Operation and Maintenance",
-      description: "Ongoing monitoring, preventive maintenance, and performance optimization."
+      description: "Scalable ground-mounted solar arrays for large properties, institutions, and industrial sites."
     }
   ]
 };
