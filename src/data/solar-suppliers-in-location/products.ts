@@ -1,12 +1,12 @@
-import onGridImg from "../../images/stitch-solar-3.jpeg";
-import offGridImg from "../../images/stitch-solar-2.jpeg";
-import hybridImg from "../../images/Hybrid-solar-system.jpg";
-import waterHeaterImg from "../../images/imgi_5_Solar-water-heater.jpg";
-import heatPumpImg from "../../images/Solar-heat-pumps.jpg";
-import waterPumpImg from "../../images/Solar-water-pumps.jpg";
-import streetLightImg from "../../images/Solar-street-lights.jpg";
-import highMastImg from "../../images/37_Solar-high-mast.jpg";
-import floodLightImg from "../../images/Solar-flood-lights.jpg";
+import onGridImg from "../../images/stitch-solar-3.webp";
+import offGridImg from "../../images/stitch-solar-2.webp";
+import hybridImg from "../../images/Hybrid-solar-system.webp";
+import waterHeaterImg from "../../images/imgi_5_Solar-water-heater.webp";
+import heatPumpImg from "../../images/Solar-heat-pumps.webp";
+import waterPumpImg from "../../images/Solar-water-pumps.webp";
+import streetLightImg from "../../images/Solar-street-lights.webp";
+import highMastImg from "../../images/37_Solar-high-mast.webp";
+import floodLightImg from "../../images/Solar-flood-lights.webp";
 
 export const getProductsData = (location: string) => ({
   eyebrow: "Our range",

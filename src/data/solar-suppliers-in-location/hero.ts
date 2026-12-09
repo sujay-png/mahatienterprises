@@ -15,7 +15,7 @@ export const getHeroData = (location: string) => ({
     link: "#products"
   },
   image: {
-    src: "/images/on-grid-solar-system.jpeg",
+    src: "/images/on-grid-solar-system.webp",
     alt: `On grid solar system installation in ${location}`,
     width: 500,
     height: 300

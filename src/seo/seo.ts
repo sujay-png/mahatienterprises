@@ -119,7 +119,7 @@ export const SITE_CONFIG = {
     'solar products'
   ],
   defaultImage:
-    'https://www.mahatienterprises.com/images/on-grid-solar-system.jpeg',
+    'https://www.mahatienterprises.com/images/on-grid-solar-system.webp',
   defaultImageAlt: 'Mahati Enterprises Solar & Power Solutions',
   defaultLogo:
     'https://www.mahatienterprises.com/images/mahati-logo.webp',

@@ -1,4 +1,4 @@
-import imgHero from '../../images/project-gallery-1.jpeg';
+import imgHero from '../../images/project-gallery-1.webp';
 
 export interface ServicesHeroData {
   tagline: string;

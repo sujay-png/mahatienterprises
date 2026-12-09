@@ -1,11 +1,11 @@
 import type { ImageMetadata } from 'astro';
 
-import imgChandra3 from '../../images/Chandrakanth kramballi3.jpg';
-import imgAj2 from '../../images/AJ institute2.jpg';
-import imgVedvyas3 from '../../images/VedvyasTantra3.jpg';
-import imgSolarBg from '../../images/solar-bg.png';
-import imgAj4 from '../../images/AJ institute4.jpg';
-import imgChandra5 from '../../images/Chandrakanth kramballi5.jpg';
+import imgChandra3 from '../../images/Chandrakanth kramballi3.webp';
+import imgAj2 from '../../images/AJ institute2.webp';
+import imgVedvyas3 from '../../images/VedvyasTantra3.webp';
+import imgSolarBg from '../../images/solar-bg.webp';
+import imgAj4 from '../../images/AJ institute4.webp';
+import imgChandra5 from '../../images/Chandrakanth kramballi5.webp';
 
 export interface ServiceCard {
   id: string;
