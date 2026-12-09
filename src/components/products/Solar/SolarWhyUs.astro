@@ -74,20 +74,22 @@
     margin-right: auto;
   }
   .why-us-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 32px;
     text-align: left;
   }
-  @media (max-width: 768px) {
-    .why-us-grid { grid-template-columns: 1fr; }
-  }
   .why-card {
+    flex: 0 1 calc((100% - 64px) / 3);
     background-color: var(--c-surface-lowest, #ffffff);
     padding: 24px;
     border-radius: 16px;
     box-shadow: var(--shadow-1, 0px 4px 20px rgba(15,23,42,0.05));
     transition: transform 0.3s ease;
+  }
+  @media (max-width: 768px) {
+    .why-card { flex: 1 1 100%; }
   }
   .why-card:hover {
     transform: translateY(-4px);
