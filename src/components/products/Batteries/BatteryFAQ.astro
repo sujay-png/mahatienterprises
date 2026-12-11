@@ -9,12 +9,16 @@ const faqData = [
     answer: "No, Sealed Lead Acid (SLA) and Valve Regulated Lead Acid (VRLA) batteries are designed to be completely maintenance-free. They do not require water top-ups and have no risk of acid spillage."
   },
   {
-    question: "Are Lithium Ion batteries worth the higher initial cost?",
-    answer: "Yes, for many applications. While the upfront cost is higher, they offer a significantly longer lifespan (up to 3-4x longer), much faster charging times, and are much lighter, offering a better Return on Investment (ROI) over time."
+    question: "How long do different types of UPS and inverter batteries last?",
+    answer: "The lifespan depends on the technology and usage. A standard lead acid battery or SLA batteries unit typically lasts 3–5 years, while advanced VRLA batteries and lithium ion batteries for inverter or solar battery packs can last anywhere from 5 to 15 years with proper care."
   },
   {
-    question: "Can you install the batteries at our facility?",
-    answer: "Absolutely. Mahati Enterprises provides end-to-end services, including professional installation by our expert technicians to ensure safe and optimal setup."
+    question: "Which is better for a home inverter or solar system: Lead Acid or Lithium-Ion?",
+    answer: "A tubular lead acid battery is a budget-friendly, proven choice for occasional power cuts, whereas a lithium ion battery for inverter or solar battery storage offers faster charging, 80–90% usable capacity, zero water maintenance, and a 3–4x longer lifespan for daily cycling."
+  },
+  {
+    question: "Can I connect your batteries to an existing rooftop solar or UPS system?",
+    answer: "Yes. Our team matches the exact voltage (12V, 24V, 48V, or high-voltage banks) and Ampere-Hour (Ah) capacity to your existing inverter or UPS. Visit our <a href=\"/solar-products\">Solar Products</a> and <a href=\"/ups-solutions\">UPS Solutions</a> pages or contact our Udupi store for a quick compatibility check."
   }
 ];
 ---
@@ -33,7 +37,7 @@ const faqData = [
 
           <div class="faq-content-wrapper" style={index === 0 ? "height: auto;" : "height: 0px;"}>
             <div class="faq-content">
-              {item.answer && <p class="faq-text">{item.answer}</p>}
+              {item.answer && <p class="faq-text" set:html={item.answer} />}
             </div>
           </div>
         </div>
@@ -92,73 +96,76 @@ const faqData = [
 
 <style>
   .faq-section {
-    background-color: var(--color-bg, #f8fafc);
-    padding: 100px 24px;
+    background-color: var(--c-background, #f8fafc);
+    padding: 80px 40px;
     width: 100%;
   }
 
+  @media (max-width: 768px) {
+    .faq-section {
+      padding: 80px 16px;
+    }
+  }
+
   .faq-container {
-    max-width: 800px;
+    max-width: 1024px;
     margin: 0 auto;
     width: 100%;
   }
 
   .faq-title {
-    font-family: var(--font-heading, 'Manrope', sans-serif);
+    font-family: var(--font-heading, 'Manrope', system-ui, sans-serif);
     font-size: 32px;
-    line-height: 1.2;
-    font-weight: 700;
-    color: var(--color-text-dark, #0f172a);
+    line-height: 40px;
+    font-weight: 600;
+    color: var(--c-primary, #0f172a);
     text-align: center;
-    margin-bottom: 56px;
-    letter-spacing: -0.01em;
-  }
-
-  @media (min-width: 768px) {
-    .faq-title {
-      font-size: 38px;
-    }
+    margin-bottom: 32px;
   }
 
   .faq-accordion {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 16px;
   }
 
-  /* Minimalist Row Item */
   .faq-item {
-    background: transparent;
-    border-radius: 0;
-    border: none;
+    background-color: var(--c-surface-lowest, #ffffff);
+    border-radius: 16px;
+    box-shadow: var(--shadow-1, 0px 4px 20px rgba(15, 23, 42, 0.05));
+    overflow: hidden;
   }
 
-  /* Trigger Button */
   .faq-trigger {
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 12px 0;
+    padding: 24px;
     background: transparent;
     border: none;
     cursor: pointer;
     text-align: left;
     user-select: none;
+    transition: background-color 0.2s;
+  }
+
+  .faq-trigger:hover {
+    background-color: rgba(15, 23, 42, 0.02);
   }
 
   .faq-question {
-    font-family: var(--font-heading, 'Manrope', sans-serif);
-    font-size: 18px;
-    font-weight: 600;
-    color: var(--color-text-dark, #0f172a);
+    font-family: var(--font-heading, 'Manrope', system-ui, sans-serif);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--c-primary, #0f172a);
     line-height: 1.4;
   }
 
   .toggle-icon {
     font-size: 24px !important;
-    color: var(--color-text-dark, #0f172a);
-    transition: transform 0.3s cubic-bezier(0.87, 0, 0.13, 1);
+    color: var(--c-primary, #0f172a);
+    transition: transform 0.35s cubic-bezier(0.87, 0, 0.13, 1);
   }
 
   .faq-item[data-state="open"] .toggle-icon {
@@ -172,13 +179,19 @@ const faqData = [
   }
 
   .faq-content {
-    padding: 12px 0 16px 0;
+    padding: 0 24px 24px 24px;
   }
 
   .faq-text {
     font-family: var(--font-body, 'Hanken Grotesk', sans-serif);
-    font-size: 15px;
-    line-height: 26px;
-    color: var(--color-text-muted, #475569);
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--c-on-surface-var, #45464d);
+  }
+
+  .faq-text :global(a) {
+    color: var(--color-secondary, #f47d20);
+    text-decoration: underline;
+    font-weight: 600;
   }
 </style>

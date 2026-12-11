@@ -29,8 +29,9 @@ export default defineConfig({
     '/solar-for-housing-societies-how-to-split-the-cost-with-your-neighbours': '/blog/solar-panels-for-apartments',
     '/blog/solar-for-housing-societies-how-to-split-the-cost-with-your-neighbours': '/blog/solar-panels-for-apartments',
 
-    '/pm-surya-ghar-muft-bijli-yojana-complete-subsidy-guide-for-2026': '/blog/solar-subsidy-2026',
-    '/blog/pm-surya-ghar-muft-bijli-yojana-complete-subsidy-guide-for-2026': '/blog/solar-subsidy-2026',
+    '/pm-surya-ghar-muft-bijli-yojana-complete-subsidy-guide-for-2026': '/blog/solar-subsidy-guide',
+    '/blog/pm-surya-ghar-muft-bijli-yojana-complete-subsidy-guide-for-2026': '/blog/solar-subsidy-guide',
+    '/blog/solar-subsidy-2026': '/blog/solar-subsidy-guide',
 
     '/privacy-policy-2': '/privacy-policy',
 
