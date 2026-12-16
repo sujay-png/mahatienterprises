@@ -99,12 +99,17 @@
     },
     {
       "source": "/pm-surya-ghar-muft-bijli-yojana-complete-subsidy-guide-for-2026",
-      "destination": "/blog/solar-subsidy-2026",
+      "destination": "/blog/solar-subsidy-guide",
       "permanent": true
     },
     {
       "source": "/blog/pm-surya-ghar-muft-bijli-yojana-complete-subsidy-guide-for-2026",
-      "destination": "/blog/solar-subsidy-2026",
+      "destination": "/blog/solar-subsidy-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/solar-subsidy-2026",
+      "destination": "/blog/solar-subsidy-guide",
       "permanent": true
     },
     {
