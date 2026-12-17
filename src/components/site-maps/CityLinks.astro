@@ -1,5 +1,6 @@
 ---
 import type { CityLink } from '../../data/sitemaps';
+import { siteMapProducts } from '../../data/sitemaps';
 
 interface Props {
   cities: CityLink[];
@@ -12,20 +13,68 @@ const { cities } = Astro.props;
     <span class="icon-circle">
       <span class="material-symbols-outlined icon-sun" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
     </span>
-    <h2 class="stitch-title">Solar Suppliers In Karnataka</h2>
-    <p class="stitch-subtitle">Serving customers across these locations</p>
+    <h2 class="stitch-title">Solar, UPS and Battery Suppliers Across Coastal Karnataka</h2>
+    <p class="stitch-subtitle">Find solar panels, UPS systems and batteries near you. Choose your town below, or start with the product you need.</p>
   </div>
 
-  <div class="stitch-grid">
-    {cities.map((city) => (
-      <a href={city.url} class="stitch-card group">
-        <span class="card-icon-container">
-          <span class="material-symbols-outlined card-icon" style="font-variation-settings: 'FILL' 1;">location_on</span>
-        </span>
-        <span class="card-title">{city.name}</span>
-        <span class="material-symbols-outlined arrow-icon">arrow_forward</span>
-      </a>
-    ))}
+  <div class="category-block">
+    <div class="category-header">
+      <h3 class="category-title">Browse By Location</h3>
+      <p class="category-subtitle">See solar, UPS and battery options for your town</p>
+    </div>
+
+    <div class="stitch-grid">
+      {cities.map((city) => (
+        <div class="stitch-card">
+          <div class="card-header">
+            <span class="card-icon-container">
+              <span class="material-symbols-outlined card-icon" style="font-variation-settings: 'FILL' 1;">location_on</span>
+            </span>
+            <h4 class="card-title">{city.name}</h4>
+          </div>
+          <ul class="city-links-list">
+            {city.links.map((link) => (
+              <li>
+                <a href={link.url} class="city-product-link">
+                  <span>{link.label}</span>
+                  <span class="material-symbols-outlined link-arrow">arrow_forward</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <div class="category-block">
+    <div class="category-header">
+      <h3 class="category-title">Browse By Product</h3>
+      <p class="category-subtitle">Know what you're looking for? Pick a product to see all the towns we serve</p>
+    </div>
+
+    <div class="stitch-grid">
+      {siteMapProducts.map((product) => (
+        <div class="stitch-card">
+          <div class="card-header">
+            <span class="card-icon-container">
+              <span class="material-symbols-outlined card-icon" style="font-variation-settings: 'FILL' 1;">{product.icon}</span>
+            </span>
+            <h4 class="card-title">{product.name}</h4>
+          </div>
+          <ul class="city-links-list">
+            {product.links.map((link) => (
+              <li>
+                <a href={link.url} class="city-product-link">
+                  <span>{link.label}</span>
+                  <span class="material-symbols-outlined link-arrow">arrow_forward</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
   </div>
 </section>
 

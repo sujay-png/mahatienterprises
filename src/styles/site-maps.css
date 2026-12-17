@@ -46,7 +46,7 @@
 
 /* Site Maps City Links Styles */
 .stitch-city-section {
-  max-width: 56rem; /* 4xl */
+  max-width: 72rem;
   margin: 0 auto;
   padding: 5rem 1.25rem;
 }
@@ -59,7 +59,8 @@
 
 .stitch-header {
   text-align: center;
-  margin-bottom: 4rem;
+  max-width: 48rem;
+  margin: 0 auto 4rem auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -83,57 +84,99 @@
 
 .stitch-title {
   font-family: var(--font-heading, sans-serif);
-  font-size: 2.5rem;
-  line-height: 3rem;
+  font-size: 2.25rem;
+  line-height: 2.75rem;
   color: var(--on-tertiary-container, #233144);
   margin-bottom: 0.75rem;
   font-weight: 700;
 }
 
+@media (min-width: 768px) {
+  .stitch-title {
+    font-size: 2.5rem;
+    line-height: 3rem;
+  }
+}
+
 .stitch-subtitle {
   color: var(--on-surface-variant, #5a4136);
   font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.category-block {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.category-block + .category-block {
+  margin-top: 4.5rem;
+}
+
+.category-header {
+  text-align: left;
+  border-left: 4px solid var(--primary-container, #ff6900);
+  padding-left: 0.875rem;
+}
+
+.category-title {
+  font-family: var(--font-heading, sans-serif);
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: var(--on-tertiary-container, #233144);
+  margin-bottom: 0.25rem;
+}
+
+.category-subtitle {
+  color: var(--on-surface-variant, #5a4136);
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 .stitch-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
+  gap: 1.5rem;
 }
 
 @media (min-width: 640px) {
   .stitch-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  
-  /* Make the last odd item span 2 columns if there are 5 items */
-  .stitch-card:nth-child(5):last-child {
-    grid-column: span 2;
-    max-width: calc(50% - 10px);
-    margin-left: auto;
-    margin-right: auto;
-    width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .stitch-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
 .stitch-card {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   gap: 1rem;
-  padding: 1.25rem;
+  padding: 1.5rem;
   background-color: var(--surface-container-lowest, #ffffff);
-  border-radius: 0.75rem;
-  border: 1px solid rgba(226, 191, 176, 0.4); /* outline-variant/40 */
+  border-radius: 0.875rem;
+  border: 1px solid rgba(226, 191, 176, 0.45);
   box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.06);
   transition: all 0.25s ease;
-  text-decoration: none;
-  cursor: pointer;
 }
 
 .stitch-card:hover {
   box-shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.12);
-  border-color: rgba(255, 105, 0, 0.4); /* primary-container/40 */
-  transform: translateY(-3px);
+  border-color: rgba(255, 105, 0, 0.45);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding-bottom: 0.875rem;
+  border-bottom: 1px solid rgba(226, 191, 176, 0.35);
 }
 
 .card-icon-container {
@@ -141,44 +184,63 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 2.75rem;
-  height: 2.75rem;
+  width: 2.5rem;
+  height: 2.5rem;
   border-radius: 9999px;
   background-color: rgba(255, 105, 0, 0.1);
-  transition: background-color 0.25s ease;
-}
-
-.stitch-card:hover .card-icon-container {
-  background-color: rgba(255, 105, 0, 0.15);
 }
 
 .card-icon {
   color: var(--primary-container, #ff6900);
-  font-size: 1.5rem;
+  font-size: 1.375rem;
 }
 
 .card-title {
   font-family: var(--font-heading, sans-serif);
-  font-size: 1.5rem;
-  line-height: 2rem;
-  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
   color: var(--on-tertiary-container, #233144);
-  transition: color 0.25s ease;
+  margin: 0;
 }
 
-.stitch-card:hover .card-title {
+.city-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.city-product-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #f8fafc;
+  color: var(--on-tertiary-container, #233144);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.city-product-link:hover {
+  background-color: rgba(255, 105, 0, 0.08);
   color: var(--primary-container, #ff6900);
 }
 
-.arrow-icon {
-  margin-left: auto;
+.link-arrow {
+  font-size: 1.125rem;
   color: var(--primary-container, #ff6900);
-  opacity: 0;
-  transform: translateX(-6px);
-  transition: all 0.25s ease;
+  opacity: 0.75;
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-.stitch-card:hover .arrow-icon {
+.city-product-link:hover .link-arrow {
   opacity: 1;
-  transform: translateX(0);
+  transform: translateX(3px);
 }
