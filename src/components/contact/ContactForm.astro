@@ -1,9 +1,15 @@
 ---
 import { contactData } from '../../data/contact/contactData';
+
+interface Props {
+  title?: string;
+}
+
+const { title = 'Send us a message' } = Astro.props;
 ---
 
 <div class="contact-form-card">
-  <h2 class="form-title">Send us a message</h2>
+  <h2 class="form-title">{title}</h2>
 
   <!-- Status notification banner -->
   <div id="formStatus" class="form-status" style="display: none;" role="alert"></div>

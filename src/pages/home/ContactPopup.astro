@@ -1,0 +1,157 @@
+---
+import ContactForm from '../../components/contact/ContactForm.astro';
+---
+
+<div
+  id="homeContactPopup"
+  class="popup-overlay"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Contact Mahati Enterprises"
+  aria-hidden="true"
+>
+  <div class="popup-dialog">
+    <button
+      type="button"
+      id="closeHomeContactPopup"
+      class="popup-close-btn"
+      aria-label="Close contact form"
+    >
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <ContactForm title="Quick Inquiry" />
+  </div>
+</div>
+
+<script>
+  const POPUP_STORAGE_KEY = 'mahati_contact_popup_seen';
+
+  function initHomeContactPopup() {
+    const overlay = document.getElementById('homeContactPopup');
+    const closeBtn = document.getElementById('closeHomeContactPopup');
+    if (!overlay || !closeBtn) return;
+
+    const closePopup = () => {
+      overlay.classList.remove('is-open');
+      overlay.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      try {
+        sessionStorage.setItem(POPUP_STORAGE_KEY, '1');
+      } catch {
+        // Ignore storage access errors
+      }
+    };
+
+    const openPopup = () => {
+      overlay.classList.add('is-open');
+      overlay.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      try {
+        sessionStorage.setItem(POPUP_STORAGE_KEY, '1');
+      } catch {
+        // Ignore storage access errors
+      }
+    };
+
+    let alreadySeen = false;
+    try {
+      alreadySeen = sessionStorage.getItem(POPUP_STORAGE_KEY) === '1';
+    } catch {
+      alreadySeen = false;
+    }
+
+    if (!alreadySeen) {
+      window.setTimeout(openPopup, 800);
+    }
+
+    closeBtn.addEventListener('click', closePopup);
+
+    overlay.addEventListener('click', (event) => {
+      if (event.target === overlay) {
+        closePopup();
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && overlay.classList.contains('is-open')) {
+        closePopup();
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHomeContactPopup, { once: true });
+  } else {
+    initHomeContactPopup();
+  }
+</script>
+
+<style>
+  .popup-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background-color: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+
+  .popup-overlay.is-open {
+    display: flex;
+    opacity: 1;
+  }
+
+  .popup-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 680px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    border-top: 4px solid var(--color-secondary, #f47d20);
+    background-color: #ffffff;
+    box-shadow: 0 24px 64px rgba(15, 23, 42, 0.28);
+  }
+
+  .popup-dialog :global(.contact-form-card) {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .popup-dialog :global(.form-title) {
+    text-align: center;
+  }
+
+  .popup-close-btn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 10;
+    width: 38px;
+    height: 38px;
+    border-radius: 9999px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    color: var(--color-primary, #0f172a);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .popup-close-btn:hover {
+    background-color: #fff5ed;
+    border-color: var(--color-secondary, #f47d20);
+    color: var(--color-secondary, #f47d20);
+  }
+
+  .popup-close-btn .material-symbols-outlined {
+    font-size: 20px;
+  }
+</style>
