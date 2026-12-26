@@ -164,6 +164,35 @@ const { title = 'Send us a message' } = Astro.props;
     </div>
 
 
+    <!-- Location / Recent Electricity Bill -->
+    <div class="form-row">
+
+      <div class="form-group">
+        <label for="location">Location <span class="required-star">*</span></label>
+
+        <input
+          type="text"
+          id="location"
+          placeholder="e.g., Udupi, Manipal, Mangalore"
+          autocomplete="address-level2"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="electricityBill">Recent Electricity Bill <span class="required-star">*</span></label>
+
+        <input
+          type="text"
+          id="electricityBill"
+          placeholder="e.g., ₹3,500 / month"
+          required
+        />
+      </div>
+
+    </div>
+
+
     <!-- Project Details -->
     <div class="form-group">
 
@@ -269,6 +298,12 @@ const { title = 'Send us a message' } = Astro.props;
 
   const commentsInput =
     document.querySelector('#comments') as HTMLTextAreaElement | null;
+
+  const locationInput =
+    document.querySelector('#location') as HTMLInputElement | null;
+
+  const electricityBillInput =
+    document.querySelector('#electricityBill') as HTMLInputElement | null;
 
   const submissionFrame =
     document.querySelector('#gform_submission_frame') as HTMLIFrameElement | null;
@@ -538,13 +573,27 @@ const { title = 'Send us a message' } = Astro.props;
       formStatus.style.display = 'none';
     }
 
-    // Capture and augment comments with selected product sub-type
-    // This guarantees the chosen sub-type appears in email notifications
-    // even if the WP email template doesn't have {all_fields}
-    if (commentsInput && productType && productType.value) {
+    // Capture and augment comments with selected product sub-type, location, and electricity bill
+    // This guarantees they appear in WordPress entries and email notifications
+    // without modifying the WordPress Gravity Form fields or breaking state_1 validation
+    if (commentsInput) {
       originalCommentsText = commentsInput.value;
-      const categoryName = productSelect?.value || 'Selected Product';
-      commentsInput.value = `[Product Category: ${categoryName} | Type: ${productType.value}]\n\n${originalCommentsText}`;
+      const metaParts: string[] = [];
+
+      if (productType && productType.value) {
+        const categoryName = productSelect?.value || 'Selected Product';
+        metaParts.push(`Product Category: ${categoryName} | Type: ${productType.value}`);
+      }
+      if (locationInput && locationInput.value.trim()) {
+        metaParts.push(`Location: ${locationInput.value.trim()}`);
+      }
+      if (electricityBillInput && electricityBillInput.value.trim()) {
+        metaParts.push(`Recent Electricity Bill: ${electricityBillInput.value.trim()}`);
+      }
+
+      if (metaParts.length > 0) {
+        commentsInput.value = `[${metaParts.join(' | ')}]\n\n${originalCommentsText}`;
+      }
     }
 
     // Indicate Submitting
